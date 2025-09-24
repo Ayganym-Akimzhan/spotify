@@ -1,0 +1,274 @@
+body {
+  display: flex;
+  justify-content: flex-start;
+  background-color: black;
+  min-height: 100vh;
+}
+.page {
+  width: 1300px;
+
+  display: flex;
+  flex-direction: column;
+  font-family: sans-serif;
+}
+p {
+  color: #848383;
+}
+.top {
+  width: 1300px;
+  height: 50px;
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+.end {
+  display: flex;
+  gap: 15px;
+}
+.icon {
+  border-radius: 50%;
+  height: 50px;
+  width: 60px;
+  background-color: #424242;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.icon:hover {
+  background-color: #1f1f1f;
+}
+.house {
+  height: 35px;
+  width: 35px;
+}
+
+.search {
+  background-color: #1f1f1f;
+  border: none;
+  color: white;
+  height: 30px;
+  width: 450px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+}
+
+.brasket {
+  height: 38px;
+  width: 40px;
+  border-left: 1px solid gray;
+  margin-left: 180px;
+}
+
+.write {
+  color: white;
+  background-color: #1f1f1f;
+  border: none;
+  height: 30px;
+}
+
+.white-but {
+  height: 40px;
+  width: 250px;
+  border-radius: 20px;
+  background-color: white;
+  font-weight: 600;
+  border: none;
+  transition: 0.3s;
+}
+.white-but:hover {
+  background-color: black;
+  color: white;
+  font-weight: 700;
+}
+
+.gray-but:hover {
+  background-color: rgb(129, 125, 125);
+  color: #1f1f1f;
+  font-weight: 700;
+}
+.gray-but {
+  height: 40px;
+  width: 250px;
+  border-radius: 20px;
+  background-color: black;
+  color: white;
+  border: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.spot {
+  width: 50px;
+  height: 50px;
+}
+.spot:hover {
+  background-color: #424242;
+  border-radius: 50%;
+}
+.right {
+  display: flex;
+  flex-direction: column;
+  height: 530px;
+  width: 300px;
+  background-color: #1f1f1f;
+  border-radius: 15px;
+  padding: 15px;
+  gap: 25px;
+}
+.left {
+  display: flex;
+  flex-direction: column;
+  background-color: #1f1f1f;
+  border-radius: 15px;
+  height: 530px;
+  width: 1000px;
+  padding: 20px;
+  gap: 40px;
+  overflow: hidden;
+}
+.playlist {
+  height: 35px;
+  border-radius: 20px;
+  width: 110px;
+  background-color: #5a5757;
+  color: white;
+  border: none;
+  transition: 0.3s;
+}
+.playlist:hover {
+  background-color: white;
+  color: #424242;
+}
+.right-top {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 15px;
+}
+.text {
+  font-weight: 570;
+  color: white;
+  font-size: 20px;
+}
+.right-end {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-top: 20px;
+}
+.singer {
+  display: flex;
+  gap: 15px;
+  justify-content: flex-start;
+  align-items: center;
+}
+.singer:hover {
+  filter: brightness(30%);
+  transition: 0.3s;
+}
+.singer-name {
+  display: flex;
+  flex-direction: column;
+  line-height: 0px;
+}
+.singer-photo {
+  border-radius: 50%;
+  height: 50px;
+  width: 50px;
+  overflow: hidden;
+}
+.actor {
+  width: 100%;
+  height: 100%;
+}
+
+.end-but-1 {
+  background-color: white;
+  color: black;
+  height: 40px;
+  width: 60px;
+  border-radius: 20px;
+  border: none;
+  transition: 0.3s;
+}
+.end-but-1:hover {
+  background-color: #5a5757;
+  color: white;
+}
+.end-but-2:hover {
+  background-color: white;
+  color: #5a5757;
+}
+
+.end-but-2 {
+  background-color: #5a5757;
+  color: white;
+  height: 40px;
+  width: 80px;
+  border-radius: 20px;
+  border: none;
+  transition: 0.3s;
+}
+.end-medium {
+  display: flex;
+  gap: 10px;
+}
+.album {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  background-color: #424242;
+  height: 60px;
+  width: 220px;
+  gap: 10px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.album-photo {
+  height: 60px;
+  width: 60px;
+}
+.album:hover {
+  filter: brightness(50%);
+  transition: 0.3s;
+}
+.for-you {
+  display: flex;
+  flex-direction: column;
+  line-height: 0px;
+}
+.end-text {
+  display: flex;
+  justify-content: space-between;
+}
+.box-image {
+  width: 180px;
+  height: 180px;
+  border-radius: 5px;
+}
+.box-image:hover {
+  filter: brightness(30%);
+  transition: 0.3s;
+}
+.boxes {
+  display: flex;
+  gap: 30px;
+}
+.box-2 {
+  filter: brightness(50%);
+}
+.box-1 {
+  position: relative;
+  z-index: 0;
+}
+.green-button {
+  opacity: 0;
+  position: absolute;
+  z-index: 1;
+}
+.box-1:hover .green-button {
+  opacity: 1;
+}
